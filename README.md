@@ -23,8 +23,6 @@
 
 ---
 
----
-
 ## 🚀 Featured Projects
 
 - 🌿 **Leafy Plant Selling Platform** – Full-stack plant e-commerce platform with AI-powered plant care features.
